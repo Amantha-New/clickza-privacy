@@ -1,0 +1,15 @@
+{
+  "name": "clickza-privacy-policy",
+  "version": "1.0.0",
+  "description": "Official Privacy Policy, Terms of Service, and Return Policy for Clickza Mobile Application",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "privacy-policy",
+    "terms-of-service",
+    "clickza"
+  ],
+  "author": "Clickza"
+}
