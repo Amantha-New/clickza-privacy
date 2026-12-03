@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clickza — Official Privacy Policy, Terms &amp; Consumer Protection</title>
+    <link rel="icon" type="image/png" href="./app_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sky: #0383FE;
+            --blue: #0965EC;
+            --royal: #1F43D5;
+            --indigo: #331DAC;
+            --navy: #0A142F;
+            --blue-soft: #EBF3FF;
+            --blue-border: #D0E2FF;
+            --bg-canvas: #F4F7FC;
+            --surface: #FFFFFF;
+            --text-main: #0F172A;
+            --text-body: #334155;
+            --text-muted: #64748B;
+            --border: #E2E8F0;
+            --radius-lg: 22px;
+            --radius-md: 14px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-canvas);
+            color: var(--text-body);
+            line-height: 1.75;
+        }
+
+        /* Sticky Glass Navigation Bar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--blue-border);
+            padding: 14px 24px;
+        }
+
+        .navbar-content {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand-logo {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: 0 6px 18px rgba(9, 101, 236, 0.25);
+            border: 1.5px solid var(--blue-border);
+        }
+
+        .brand-text h1 {
+            font-size: 19px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            line-height: 1.15;
+            color: var(--navy);
+        }
+
+        .brand-text p {
+            font-size: 11px;
+            color: var(--blue);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            margin: 0;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 700;
+            font-size: 13.5px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            transition: all 0.18s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--blue);
+            background: var(--blue-soft);
+        }
+
+        /* Hero Banner (Clickza Official Blue Gradient) */
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--indigo) 25%, var(--royal) 60%, var(--sky) 100%);
+            color: white;
+            padding: 58px 24px 66px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.28), transparent 70%);
+            top: -120px;
+            right: -80px;
+            pointer-events: none;
+        }
+
+        .hero-container {
+            max-width: 820px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 18px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.9px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.92);
+            max-width: 660px;
+            margin: 0 auto 16px;
+            line-height: 1.65;
+        }
+
+        .hero-meta {
+            display: inline-block;
+            font-size: 12.5px;
+            color: rgba(224, 242, 254, 0.92);
+            background: rgba(10, 20, 47, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        /* Main Content */
+        .main-container {
+            max-width: 920px;
+            margin: -34px auto 64px;
+            padding: 0 16px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--blue-border);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: 0 14px 40px rgba(10, 20, 47, 0.06);
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 640px) {
+            .card {
+                padding: 24px 18px;
+            }
+            .hero h2 {
+                font-size: 27px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        .callout {
+            background: var(--blue-soft);
+            border-left: 4px solid var(--blue);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 8px 0 24px;
+        }
+
+        .callout p {
+            font-size: 14.5px;
+            color: var(--royal);
+            font-weight: 600;
+            margin: 0;
+        }
+
+        h3.section-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--navy);
+            margin-top: 32px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid #EEF3FA;
+            padding-bottom: 10px;
+        }
+
+        h3.section-title:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 15px;
+            margin-bottom: 14px;
+            color: var(--text-body);
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 18px;
+        }
+
+        li {
+            font-size: 14.5px;
+            margin-bottom: 10px;
+            color: var(--text-body);
+        }
+
+        li strong {
+            color: var(--navy);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 18px 0;
+        }
+
+        @media (max-width: 600px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .feature-box {
+            background: #F8FAFF;
+            border: 1px solid var(--blue-border);
+            border-radius: var(--radius-md);
+            padding: 18px;
+        }
+
+        .feature-box h4 {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        .feature-box p {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .deletion-box {
+            background: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-radius: var(--radius-md);
+            padding: 22px;
+            margin: 20px 0;
+        }
+
+        .deletion-box h4 {
+            color: #991B1B;
+            font-size: 16px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .deletion-box p, .deletion-box li {
+            color: #7F1D1D;
+            font-size: 14px;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, var(--navy), #162447);
+            color: white;
+            border-radius: var(--radius-lg);
+            padding: 36px;
+            margin-top: 28px;
+            box-shadow: 0 16px 40px rgba(10, 20, 47, 0.16);
+        }
+
+        .contact-card h3 {
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #FFF;
+        }
+
+        .contact-card p {
+            color: #CBD5E1;
+            font-size: 14.5px;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            padding: 14px 16px;
+            border-radius: 12px;
+            font-size: 14px;
+            color: #F8FAFC;
+        }
+
+        .contact-item strong {
+            color: #38BDF8;
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            margin-bottom: 3px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 34px 20px;
+            color: var(--text-muted);
+            font-size: 13.5px;
+            border-top: 1px solid var(--border);
+            background: #FFFFFF;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="#" class="brand">
+                <img src="./app_logo.png" alt="Clickza Logo" class="brand-logo">
+                <div class="brand-text">
+                    <h1>Clickza</h1>
+                    <p>Official Legal &amp; Trust Center</p>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#privacy" class="nav-link active">Privacy Policy</a>
+                <a href="#terms" class="nav-link">Terms of Service</a>
+                <a href="#returns" class="nav-link">Returns &amp; Refunds</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-pill">&#128737;&#65039; Google Play Policy Compliant &bull; Sri Lanka</div>
+            <h2>Privacy Policy &amp; Terms of Service</h2>
+            <p>Transparent data protection standards, consumer rights, and fair commerce protections for the Clickza mobile application (<code>com.clickza.app</code>) and affiliated web services.</p>
+            <div class="hero-meta">Effective Date: December 2026 &bull; Jurisdiction: Sri Lanka</div>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <!-- PRIVACY POLICY -->
+        <section id="privacy" class="card">
+            <div class="callout">
+                <p>&#128274; <strong>Zero Data-Selling Guarantee:</strong> Clickza never sells, rents, or trades your personal data to third-party advertisers or data brokers. Your information is used strictly to fulfill orders, secure your account, and deliver support.</p>
+            </div>
+
+            <p>Welcome to <strong>Clickza</strong> ("Clickza", "we", "us", or "our"). This Privacy Policy explains how we collect, use, store, protect, and delete information when you use the <strong>Clickza</strong> Android application or related web portals.</p>
+
+            <h3 class="section-title">&#128203; 1. Information We Collect</h3>
+            <ul>
+                <li><strong>Account &amp; Identity Data:</strong> Full name, email address, and Firebase Authentication UID when you register or sign in using Email/Password or Google Sign-In.</li>
+                <li><strong>Delivery &amp; Contact Data:</strong> Recipient name, phone number, optional alternate phone number, delivery street address, city, district, province, landmark, and postal code required to ship parcels across Sri Lanka.</li>
+                <li><strong>Orders &amp; Payment Metadata:</strong> Purchased items, quantities, order timestamps, Cash on Delivery (COD) or bank-transfer slip references, and delivery status updates. <em>Note: Clickza does not store raw credit/debit card numbers or CVV codes.</em></li>
+                <li><strong>Support &amp; Media Uploads:</strong> Messages, return/warranty photos, or bank payment slips voluntarily uploaded by you via Live Support or order forms.</li>
+                <li><strong>Loyalty, Vouchers &amp; Affiliate Program Data:</strong> Clickza Coin balances, Spin &amp; Win history, promo code redemptions, and referral codes/payout requests (for enrolled Affiliates).</li>
+                <li><strong>On-Device Personalization &amp; Aggregate Metrics:</strong> Our recommendation engine ranks products locally on your device. Anonymous, aggregated daily catalog counts (such as total product views or search terms) may be recorded without personally identifiable tracking.</li>
+                <li><strong>Push Notification Tokens:</strong> Firebase Cloud Messaging (FCM) tokens used strictly to send order updates and promotional alerts (you may opt out anytime in Account Settings).</li>
+            </ul>
+
+            <h3 class="section-title">&#9881;&#65039; 2. How We Use Your Information</h3>
+            <div class="grid-2">
+                <div class="feature-box">
+                    <h4>&#128230; Order Processing &amp; Courier Dispatch</h4>
+                    <p>Confirming purchases, verifying Cash on Delivery orders, printing waybills, and delivering parcels island-wide.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>&#128737;&#65039; Fraud &amp; Abuse Prevention</h4>
+                    <p>Detecting automated bots, fake COD orders, promo/coin manipulation, and unauthorized app tampering.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>&#128172; Customer Care &amp; Returns</h4>
+                    <p>Providing real-time support chat, resolving delivery inquiries, and verifying return or warranty claims.</p>
+                </div>
+                <div class="feature-box">
+                    <h4>&#127873; Rewards &amp; VIP Club</h4>
+                    <p>Managing your Clickza VIP tier, Coin wallet, discount vouchers, and Affiliate commissions.</p>
+                </div>
+            </div>
+
+            <h3 class="section-title">&#9729;&#65039; 3. Infrastructure &amp; Limited Data Sharing</h3>
+            <ul>
+                <li><strong>Google Firebase (Google LLC):</strong> Authentication, Cloud Firestore, Cloud Functions, and FCM push notifications, protected with TLS/SSL encryption in transit and Google Cloud encryption at rest.</li>
+                <li><strong>Cloudinary Media CDN:</strong> Securely hosts product photography and user-submitted return/slip images over HTTPS.</li>
+                <li><strong>Sri Lankan Courier Partners:</strong> Only necessary shipping details (recipient name, phone, and address) are shared with logistics partners solely to complete parcel delivery.</li>
+                <li><strong>Legal Compliance:</strong> We may disclose records if strictly required by Sri Lankan law enforcement or a valid court order.</li>
+            </ul>
+
+            <h3 class="section-title">&#128465;&#65039; 4. Account &amp; Data Deletion Rights</h3>
+            <div class="deletion-box">
+                <h4>Instant In-App &amp; Email Account Erasure</h4>
+                <p>You have full control over your personal data and may permanently delete your Clickza account at any time:</p>
+                <ul>
+                    <li><strong>Directly Inside the App:</strong> Open <em>Account &rarr; Settings &rarr; Delete Account</em> to immediately initiate permanent account erasure.</li>
+                    <li><strong>Via Email Request:</strong> Email <strong>amanthailakshana@gmail.com</strong> from your registered email address with the subject <em>"Clickza Account Deletion Request"</em>.</li>
+                </ul>
+                <p>Verified deletion requests permanently erase personal identifiers, saved addresses, and support threads within 7 business days (minimal tax/accounting order invoices may be retained only where legally required).</p>
+            </div>
+
+            <h3 class="section-title">&#128118; 5. Children's Privacy</h3>
+            <p>Clickza is intended for users aged <strong>18 years and older</strong> (or minors using the platform under direct parental/guardian supervision). We do not knowingly collect personal information from children under 13. Contact us immediately if you believe a child under 13 has registered, and we will promptly delete the account.</p>
+
+            <h3 class="section-title">&#128272; 6. Data Security</h3>
+            <p>We enforce strict Firestore zero-trust access rules, HTTPS-only transport, encrypted local storage, and runtime integrity protections to safeguard user accounts and order records.</p>
+        </section>
+
+        <!-- MERCHANT-PROTECTIVE TERMS OF SERVICE -->
+        <section id="terms" class="card">
+            <h3 class="section-title">&#128220; Terms of Service &amp; Fair Commerce Rules</h3>
+            <p>By downloading, accessing, or placing an order on <strong>Clickza</strong>, you legally agree to the following terms:</p>
+            <ul>
+                <li><strong>1. Order Acceptance &amp; Right to Cancel:</strong> An order confirmation in the app does not constitute an irrevocable contract until dispatched. Clickza reserves the absolute right to verify, hold, limit quantities on, or cancel any order due to stock depletion, suspected fraud, unreachable phone numbers, repeated Cash on Delivery (COD) refusals, or typographical/pricing errors without penalty.</li>
+                <li><strong>2. Cash on Delivery (COD) Responsibility:</strong> Selecting COD is a binding commitment to receive the parcel and pay the full invoice amount to the courier. Repeatedly refusing confirmed COD deliveries or providing false addresses may result in permanent COD restriction or account termination.</li>
+                <li><strong>3. Coins, Deals, Vouchers &amp; Affiliate Anti-Abuse:</strong> Clickza Coins, Lucky Wheel prizes, Rs. 2 / Rs. 100 Super Deals, 3-in-1 Combos, and Promo Codes are promotional benefits with <strong>no independent monetary/cash value</strong>, are non-transferable, and may be modified or discontinued at any time. Creating multiple accounts, self-referring, exploiting glitches, or tampering with app APIs results in immediate forfeiture of all rewards, commissions, and permanent account ban.</li>
+                <li><strong>4. Product Representation &amp; Pricing:</strong> Product images are for illustrative clarity; slight color or packaging variations from manufacturers do not constitute defects. Prices and delivery fees are displayed in Sri Lankan Rupees (LKR) and may change prior to checkout without notice.</li>
+                <li><strong>5. Intellectual Property:</strong> All Clickza trademarks, logos, software code, UI designs, and curated content are the exclusive property of Clickza. Reverse-engineering, scraping, or cloning the app is strictly prohibited.</li>
+                <li><strong>6. Disclaimer &amp; Limitation of Liability:</strong> Clickza provides its platform on an <em>"AS IS"</em> and <em>"AS AVAILABLE"</em> basis. To the maximum extent permitted by law, Clickza shall not be liable for indirect, incidental, or courier-delay damages, and Clickza's total aggregate liability for any order dispute shall strictly never exceed the actual amount paid by you for that specific item.</li>
+                <li><strong>7. Governing Law &amp; Policy Updates:</strong> These terms are governed exclusively by the laws of the <strong>Democratic Socialist Republic of Sri Lanka</strong>. Continued use of Clickza after updates constitutes acceptance of the revised terms.</li>
+            </ul>
+        </section>
+
+        <!-- RETURNS & REFUNDS -->
+        <section id="returns" class="card">
+            <h3 class="section-title">&#128260; Return, Replacement &amp; Refund Policy</h3>
+            <ul>
+                <li><strong>Eligibility Window:</strong> Physical defects, wrong items, or transit damage must be reported within <strong>7 days</strong> of delivery via in-app <em>Orders &rarr; Request Return</em> or Live Support.</li>
+                <li><strong>Mandatory Proof:</strong> Customers must provide clear photos and/or a continuous unboxing video showing the courier waybill and the reported issue. Items must be unused, unwashed, and in original packaging with all accessories intact.</li>
+                <li><strong>Non-Returnable Cases:</strong> Change-of-mind returns, customer-caused physical/liquid damage, opened hygiene/earbud consumables (unless dead on arrival), and items missing original packaging are not eligible for return or refund.</li>
+                <li><strong>Final Inspection &amp; Resolution:</strong> All returned parcels undergo quality inspection by Clickza before approval. Approved claims are resolved via replacement or bank transfer/original-method refund within <strong>3 to 7 business days</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-card">
+            <h3>Clickza Support &amp; Privacy Officer</h3>
+            <p>For order inquiries, return verification, or privacy/account deletion requests, contact our official Sri Lanka support desk:</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <strong>Official Email</strong>
+                    amanthailakshana@gmail.com
+                </div>
+                <div class="contact-item">
+                    <strong>Support Hotline / WhatsApp</strong>
+                    +94 71 134 6370
+                </div>
+                <div class="contact-item">
+                    <strong>In-App Live Chat</strong>
+                    Account Tab &rarr; Live Support
+                </div>
+                <div class="contact-item">
+                    <strong>Service Territory</strong>
+                    Island-wide, Sri Lanka &#127473;&#127472;
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Clickza Sri Lanka. All rights reserved. Package ID: <code>com.clickza.app</code></p>
+    </footer>
+
+</body>
+</html>
